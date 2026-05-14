@@ -1,0 +1,19 @@
+# Database
+mysql-connector-python
+
+# Web scraping
+selenium
+selenium-stealth
+undetected-chromedriver
+requests
+beautifulsoup4
+
+# Image processing & captcha
+Pillow
+imagehash
+
+# Data processing
+pandas
+
+# System & process management
+psutil
